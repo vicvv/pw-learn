@@ -277,6 +277,7 @@ version = "0.1.0"
 description = "A hands-on course for learning Playwright with Python and pytest"
 readme = "README.md"
 requires-python = ">=3.10"
+dependencies = ["pytest-playwright"]
 
 [tool.setuptools.packages.find]
 where = ["src"]
@@ -285,7 +286,7 @@ where = ["src"]
 What it says:
 
 - [build-system] - pip uses setuptools to build the package.
-- [project] - the package's name and version, and the Python versions it needs.
+- [project] - the package's name and version, the Python versions it needs, and what it depends on. dependencies means that installing pw_learn also installs pytest-playwright, and with it pytest and Playwright.
 - [tool.setuptools.packages.find] where = ["src"] - look for packages inside src/. That is how pip finds pw_learn.
 
 Install it, with the venv active:

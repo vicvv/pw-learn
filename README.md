@@ -158,6 +158,14 @@ pip install "git+https://github.com/vicvv/pw-learn.git"    # into another projec
 to run it yourself. Only the `pw_learn` package is installed; the tests, docs and
 settings files stay in the repo.
 
+Installing `pw_learn` also installs pytest-playwright, and with it pytest and
+Playwright, because `pyproject.toml` lists it as a dependency. The pinned
+versions in `requirements.txt` are what you actually want for the course,
+though: `pyproject.toml` names the dependency without pinning it.
+
+Module 01 explains why the `src/` layout is used and what the editable install
+changes.
+
 Module 01 explains why the `src/` layout is used and what the editable install
 changes.
 
