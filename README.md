@@ -179,5 +179,5 @@ changes.
 - Local pages built with `page.set_content()`, wherever a test should not depend
   on an outside site
 
-Demo sites change. Each module's notes end with a section on what to do if a
-locator stops working.
+Demo sites change. Where a module's tests depend on one, its notes end with a
+section on what to do if a locator stops working.
