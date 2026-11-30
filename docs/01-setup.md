@@ -78,7 +78,7 @@ Every commit stores this name and email, and anyone who can see the repo can rea
 
 2. .GITIGNORE - BEFORE ANYTHING IS ADDED
 
-Create .gitignore in the repo root, in VS Code, with these contents:
+Create .gitignore in the repo root with these contents:
 
 ```
 # Python
@@ -381,7 +381,6 @@ def test_get_started_link(page: Page):
     expect(page.get_by_role("heading", name="Installation")).to_be_visible()
 ```
 
-Paste only the code. A terminal line such as cat > file << 'EOF' inside a .py file makes pytest fail with "NameError: name 'cat' is not defined".
 
 Key ideas:
 
@@ -485,7 +484,7 @@ deactivate
 
 Other differences:
 
-- Creating files: create them in VS Code. The cat > file and heredoc commands in these notes do not exist in PowerShell.
+- Creating files: create them in your editor. The shell commands in these notes are written for zsh on macOS and need adapting.
 - Environment variables, for the current window only:
 
 ```

@@ -63,7 +63,7 @@ git init -b main
 
 STEP 3 - CREATE .GITIGNORE BEFORE ANYTHING ELSE
 
-In VS Code, create a file called .gitignore in the repo root and paste:
+Create a file called .gitignore in the repo root containing:
 
 ```
 # Python

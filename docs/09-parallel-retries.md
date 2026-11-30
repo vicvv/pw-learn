@@ -425,7 +425,7 @@ If pytest says "unrecognized arguments: -n", pytest-xdist is not installed in th
 
 Break it on purpose (this step is MEANT to fail):
 
-1. In VS Code, create a new file in the tests folder called test_09_order_dependent.py, paste these lines and save:
+1. Create a new file in the tests folder called test_09_order_dependent.py containing:
 
 ```python
 created = []
