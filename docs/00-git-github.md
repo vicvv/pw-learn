@@ -101,9 +101,6 @@ STEP 4 - ADD YOUR PROJECT FILES
 
 Create the venv, install the packages, and add the project files: README.md, pyproject.toml, pytest.ini, requirements.txt, docs/, src/ and tests/. See docs/01-setup.md.
 
-When a doc gives a file's contents, paste only the contents into the file in VS Code. Lines like cat > file << 'EOF' and EOF are terminal commands that create a file from the shell. They are never part of the file itself.
-
-
 STEP 5 - THE FIRST COMMIT
 
 ```
